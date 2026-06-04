@@ -1,0 +1,23 @@
+ÞíU<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:1217;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2011-09-15 11:12:23";s:13:"post_date_gmt";s:19:"2011-09-15 15:12:23";s:12:"post_content";s:3597:"<a href="http://www.heights.edu/admissions/open-house"><img class="aligncenter size-full wp-image-7571" src="http://heightsinterns.com/wp-content/uploads/2011/06/PageHeader-OpenHouse2014.jpg" alt="PageHeader-OpenHouse2014" width="705" height="247" /></a>
+We're honored that you are considering us, and hope our website is helpful. The Heights is a unique place, as evidenced by the many alumni who return to teach here and the life long bonds our students develop with each other and their teachers. Our goal in this website is to begin to share with you the philosophy of education, traditions, spiritual life, freedom and friendships that comprise The Heights education. This can only be an introduction, however, which ought to be completed by a visit to our campus and conversations with any one of the many enthusiastic members of The Heights community. Indeed, it is difficult, through a website, to share with you the intangibles that make our students, faculty, parents, and administrators feel as though they are part of both a family and an institution whose mission is to change the world through the education of men of faith, virtue, intelligence, and actionâ€”the education of men who are fully alive.
+<table>
+<tbody>
+<tr>
+<td><a title="Tuition and Aid" href="http://www.heights.edu/admissions/tuition-scholarships-grants/"><img class="alignleft size-full wp-image-3112" title="Admissions - Tuition and Grants" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-Tuition-and-Grants.jpg" alt="" width="320" height="96" /></a></td>
+<td><a title="Application Process" href="http://www.heights.edu/admissions/process-and-dates/"><img class="alignleft size-full wp-image-3118" title="Admissions - Application Process" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-Application-Process.jpg" alt="" width="320" height="96" /></a></td>
+</tr>
+<tr>
+<td><a title="FAQs" href="http://www.heights.edu/admissions/faqs/"><img class="alignleft size-full wp-image-3116" title="Admissions - FAQ" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-FAQ2.jpeg" alt="" width="320" height="96" /></a></td>
+<td><a title="Why The Heights?" href="http://www.heights.edu/admissions/why-the-heights/"><img class="size-full wp-image-3113 alignleft" title="Admissions - Why the Heights" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-Why-the-Heights.jpg" alt="" width="320" height="96" /></a></td>
+</tr>
+<tr>
+<td><a href="https://heights.schooladminonline.com/portal/new_inquiry"><img class="alignleft size-full wp-image-3114" title="Admissions - Inquiry" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-Inquiry.jpg" alt="" width="320" height="96" /></a></td>
+<td><a href="https://heights.schooladminonline.com/users/sign_in"><img class="alignleft size-full wp-image-3115" title="Admissions - Apply" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-Apply2.jpeg" alt="" width="320" height="96" /></a></td>
+</tr>
+<tr>
+<td><a href="http://www.heights.edu/admissions/contact-us/"><img class="alignleft size-full wp-image-3111" title="Admission - Contact Us" src="http://www.heights.edu/dev2/wp-content/uploads/2011/09/Admissions-Contact-Us-2.jpeg" alt="" width="320" height="96" /></a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<a href="http://heightsinterns.com/wp-content/uploads/2011/06/LaxCoachwStudents.jpg"><img class="aligncenter wp-image-7731" src="http://heightsinterns.com/wp-content/uploads/2011/06/LaxCoachwStudents.jpg" alt="LaxCoachwStudents" width="435" height="290" /></a>";s:10:"post_title";s:10:"Admissions";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:10:"admissions";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2011-09-15 11:12:23";s:17:"post_modified_gmt";s:19:"2011-09-15 15:12:23";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:0;s:4:"guid";s:41:"http://www.heights.edu/dev2/?page_id=1217";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

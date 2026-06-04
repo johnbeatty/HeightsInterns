@@ -1,0 +1,1 @@
+TÎ U<?php exit; ?>a:1:{s:7:"content";a:5:{s:3:"key";a:1:{i:0;s:65:"a:1:{s:11:"custom_link";s:32:"www.heights.edu/heightsbooks.pdf";}";}s:10:"_edit_last";a:1:{i:0;s:1:"1";}s:17:"_pprredirect_type";a:1:{i:0;s:3:"301";}s:16:"_pprredirect_url";a:1:{i:0;s:77:"http://www.heights.edu/dev2/wp-content/uploads/2014/05/Heights_Books_2014.pdf";}s:19:"_pprredirect_active";a:1:{i:0;s:1:"1";}}}

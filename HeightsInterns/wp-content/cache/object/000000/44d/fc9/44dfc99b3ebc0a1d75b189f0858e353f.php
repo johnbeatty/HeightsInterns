@@ -1,0 +1,1 @@
+Í3U<?php exit; ?>a:1:{s:7:"content";a:5:{s:17:"_wp_page_template";a:1:{i:0;s:19:"page-full-width.php";}s:5:"views";a:1:{i:0;s:4:"1011";}s:14:"_scoper_custom";a:1:{i:0;s:1:"1";}s:10:"_edit_lock";a:1:{i:0;s:12:"1429058528:1";}s:10:"_edit_last";a:1:{i:0;s:1:"1";}}}

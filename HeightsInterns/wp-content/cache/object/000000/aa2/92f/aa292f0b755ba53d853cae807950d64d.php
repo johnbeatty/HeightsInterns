@@ -1,0 +1,17 @@
+-3U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:1749;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2011-12-16 11:09:37";s:13:"post_date_gmt";s:19:"2011-12-16 16:09:37";s:12:"post_content";s:2632:"The athletic program that has produced three NCAA D-I team captains in the past three years has had a big week.  That’s right, sports fans, the Cavs were firing on all cylinders.
+
+<strong>Heights Basketball</strong>:  The Varsity Cavs followed up on Tuesday’s win against Trinity with a huge victory over Wilson on Wednesday night, with senior Joe Kelly hitting the game winning shot in the final seconds of the game.  Wilson was 6-2 coming into the <a href="http://basixmovie.com/hqdownlgames/" target="_blank" title="online games for kids" style="color: #555555;text-decoration:none">game</a>, with wins over Sidwell and Friendship Collegiate.  Heights freshman Kyle De Pollar nailed a couple of critical shots late in the <a href="http://copymovie.org/" target="_blank" title="Visit Website" style="color: #555555;text-decoration:none">game</a> and sophomore Isaiah Grigsby put 16 point on the board.  The future is looking good.
+
+Here’s a shot of the game-winning three:
+
+<strong>Heights Wrestling</strong>:  The wrestling team won two home matches against Massanutten and the Model School, the <a href="http://citymovie.org/" target="_blank" title="Get the facts" style="color: #555555;text-decoration:none">second</a> one by a very close margin.
+
+<a href="http://onlyattheheights.files.wordpress.com/2011/12/wrestling.jpg"><img title="Finn Mehigan representing" src="http://onlyattheheights.files.wordpress.com/2011/12/wrestling.jpg?w=300&amp;h=199" alt="" width="300" height="199" /></a>
+
+<strong>Heights Swimming</strong>:  Our Cavs topped Bullis on Thursday, 91-61, winning first place in 9 of 12 events.  John Paul Royals <a href="http://basixmovie.com/hqdownlsoft/" target="_blank" title="download program torrent" style="color: #555555;text-decoration:none">took</a> first in 4 events; Robert McHale and Griffin Kim both took first in 3.
+
+<a href="http://onlyattheheights.files.wordpress.com/2011/12/swimming.jpg"><img title="Swimming" src="http://onlyattheheights.files.wordpress.com/2011/12/swimming.jpg?w=300&amp;h=199" alt="" width="300" height="199" /></a>
+
+Incidentally, check out this interview with Heights alumnus and Notre Dame senior swimmer Conor Evans <a title="here" href="http://www.und.com/sports/m-swim/spec-rel/113011aaa.html" target="_blank">here</a>.  Additionally, an article highlighting the High Point University Lacrosse program where Heights alumnus David Pim is making his debut is up at <a title="insidelacrosse" href="http://insidelacrosse.com/news/2011/11/18/fallball-2011-high-point-panthers-check" target="_blank">insidelacrosse</a>.
+
+Excellence in all things.  GO CAVS!";s:10:"post_title";s:35:"Heights Winter Sports=Triple Threat";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:6:"closed";s:13:"post_password";s:0:"";s:9:"post_name";s:34:"heights-winter-sportstriple-threat";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2011-12-16 11:09:37";s:17:"post_modified_gmt";s:19:"2011-12-16 16:09:37";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:0;s:4:"guid";s:35:"http://www.heights.edu/dev2/?p=1749";s:10:"menu_order";i:0;s:9:"post_type";s:4:"post";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

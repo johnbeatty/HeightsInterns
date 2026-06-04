@@ -1,0 +1,2 @@
+[07-Oct-2014 19:33:31] PHP Warning:  fopen(/home1/heightt3/public_html/wp-content/themes/generatepress/style.css) [<a href='function.fopen'>function.fopen</a>]: failed to open stream: Permission denied in /home1/heightt3/public_html/wp-admin/theme-editor.php on line 107
+[07-Oct-2014 19:33:31] PHP Warning:  fread(): supplied argument is not a valid stream resource in /home1/heightt3/public_html/wp-admin/theme-editor.php on line 108

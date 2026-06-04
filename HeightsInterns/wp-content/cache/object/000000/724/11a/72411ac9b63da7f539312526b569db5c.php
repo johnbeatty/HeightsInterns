@@ -1,0 +1,7 @@
+'w.U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:5021;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2013-05-08 13:58:25";s:13:"post_date_gmt";s:19:"2013-05-08 17:58:25";s:12:"post_content";s:634:"Below are the summer reading lists for students. Click here for a list of <a href="http://www.heights.edu/reading-list/">faculty-recommended books</a> for parents' own reading lists. Click here for the <a href="http://www.heights.edu/media/heightsbooks.pdf">Heights Books program</a> for students.
+
+<a href="http://www.heights.edu/dev2/wp-content/uploads/2011/08/Lower-School-Summer-Reading.pdf">Lower School</a>
+
+<a href="http://heightsinterns.com/wp-content/uploads/2014/05/MiddleSchoolSummerReading3.pdf">Middle School</a>
+
+<a href="http://heightsinterns.com/wp-content/uploads/2014/05/summer-reading-20144.pdf">Upper School</a>";s:10:"post_title";s:14:"Summer Reading";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:13:"summerreading";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2013-05-08 13:58:25";s:17:"post_modified_gmt";s:19:"2013-05-08 17:58:25";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:0;s:4:"guid";s:36:"http://www.heights.edu/?page_id=5021";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

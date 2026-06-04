@@ -1,0 +1,1 @@
+/•5U<?php exit; ?>a:1:{s:7:"content";a:6:{s:10:"_edit_last";a:1:{i:0;s:1:"1";}s:13:"_thumbnail_id";a:1:{i:0;s:4:"6298";}s:3:"key";a:1:{i:0;s:62:"a:1:{s:11:"custom_link";s:29:"http://heights.edu/admissions";}";}s:14:"_scoper_custom";a:1:{i:0;s:1:"1";}s:16:"gce_retrieve_max";a:1:{i:0;s:2:"25";}s:10:"_edit_lock";a:1:{i:0;s:12:"1429142089:1";}}}

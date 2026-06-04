@@ -1,0 +1,7 @@
+{+U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":23:{s:2:"ID";s:4:"2226";s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-04-27 10:16:09";s:13:"post_date_gmt";s:19:"2012-04-27 14:16:09";s:12:"post_content";s:651:"<em>Tickets are almost sold out for the two Spring Play performances of Agatha Christie's "And <a href="http://downloadtown.org/freesharemobile/" target="_blank" title="apple ios downloads" style="color: #555555;text-decoration:none">Then</a> There Were None."  Tickets are $10. Call the front desk to get yours!  For a sneak peak, check out some <a href="http://downloademule.org/goodsoft/" target="_blank" title="download windows crack" style="color: #555555;text-decoration:none">photos</a> below of the cast transforming the gym into a theater.  There's also a Youtube Promo produced entirely by out students!  Enjoy.</em>
+
+
+
+&nbsp;
+
+[gallery]";s:10:"post_title";s:27:"And Then There Were None...";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:6:"closed";s:13:"post_password";s:0:"";s:9:"post_name";s:29:"and-then-there-were-none-post";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-04-27 10:16:09";s:17:"post_modified_gmt";s:19:"2012-04-27 14:16:09";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";s:1:"0";s:4:"guid";s:30:"http://www.heights.edu/?p=2226";s:10:"menu_order";s:1:"0";s:9:"post_type";s:4:"post";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";}}

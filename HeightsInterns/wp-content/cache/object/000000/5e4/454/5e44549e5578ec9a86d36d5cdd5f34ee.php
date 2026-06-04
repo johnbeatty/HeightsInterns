@@ -1,0 +1,1 @@
+TÎ U<?php exit; ?>a:1:{s:7:"content";a:2:{s:14:"_scoper_custom";a:1:{i:0;s:1:"1";}s:3:"key";a:1:{i:0;s:32:"a:1:{s:11:"custom_link";s:0:"";}";}}}

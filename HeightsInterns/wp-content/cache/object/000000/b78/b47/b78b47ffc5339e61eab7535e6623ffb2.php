@@ -1,0 +1,20 @@
+&w.U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:2837;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-09-01 06:53:38";s:13:"post_date_gmt";s:19:"2012-09-01 10:53:38";s:12:"post_content";s:3286:"<h3><strong>Course Description and Objectives</strong></h3>
+This is a very student driven course. For the AP Drawing Exam twenty-four drawings are required. Twelve of these drawings are in the “Breadth” category. These drawings should demonstrate all of the different skills and ways of working that a student has mastered: different media, subject matter, style, technical elements, and ways of composting pictures should be demonstrated. The second category is “Concentration.” These should be linked by a single idea, theme, subject matter, or style; preferably some combination of these aspects. The student here needs to demonstrate his ability to explore a single idea in depth and persistence with a very high quality of work. The AP board is looking for the students to develop this idea over the length of the year through careful work and risk taking. The third Section is Quality. For this section students choose five of their best works which can be from either the Quality or the Breadth Sections or entirely separate from both and puts them in an envelope to mail to the AP Board for review.
+
+To accomplish these goals students must be largely self-motivated and very dedicated. Students will meet regularly with the instructor throughout the year to review progress towards these goals and where the instructor will suggest changes and improvements to the student’s path.
+<h3><strong>Texts</strong></h3>
+There are no texts for this course.
+<h3><strong>Outline of Topics Covered</strong></h3>
+<strong>1<sup>st</sup> Quarter</strong>- Students will assemble pieces from previous years to make the Breadth section. If there are major gaps then specific assignments may be given to fill out the Breadth section. Student will be discussing different ideas for a Concentration section and gathering source materials to accomplish the Concentration.
+
+<strong>2<sup>nd</sup> &amp; 3<sup>rd</sup> Quarters- </strong>Working on Concentration Section- intensive work on 12 drawings
+
+<strong>4<sup>th</sup> Quarter- </strong>Students finish their Concentration Section then assemble and photograph their work to post online to the AP website. They will also send away 5 of their best pieces for the Quality section.
+<h3><strong>Course Requirements</strong></h3>
+Students will find it necessary work outside of class on their projects. Overall students should budget a minimum of about four hours of outside of class drawing and painting time per week.
+<h3><strong>Successful Students</strong></h3>
+I am eager to meet with students if they would like extra help on a project. I am usually available to meet either at lunch or after school. Please don’t hesitate to contact me in person, in email, or over the phone if you have any concerns.
+
+In addition to class time students are highly encouraged to use their study halls to draw and paint in the art room. I hope students will cultivate a habit of drawing inside and outside of the classroom.
+
+To succeed in this course students should really learn to love drawing and enjoy completing a projects well. To successfully complete projects takes persistence, patience, attentiveness and love for reality all of which students will have some in some measure already and grow in as they continue practicing the visual arts.";s:10:"post_title";s:6:"Art AP";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:6:"art-ap";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-09-01 06:53:38";s:17:"post_modified_gmt";s:19:"2012-09-01 10:53:38";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:2511;s:4:"guid";s:36:"http://www.heights.edu/?page_id=2837";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

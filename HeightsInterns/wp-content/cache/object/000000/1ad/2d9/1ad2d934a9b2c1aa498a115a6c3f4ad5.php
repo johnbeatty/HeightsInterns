@@ -1,0 +1,1 @@
+ZT3U<?php exit; ?>a:1:{s:7:"content";a:5:{s:10:"_edit_last";a:1:{i:0;s:1:"1";}s:17:"_wp_page_template";a:1:{i:0;s:7:"default";}s:19:"_pprredirect_active";a:1:{i:0;s:1:"1";}s:17:"_pprredirect_type";a:1:{i:0;s:3:"301";}s:16:"_pprredirect_url";a:1:{i:0;s:49:"https://sites.google.com/a/heights.edu/it/how-tos";}}}

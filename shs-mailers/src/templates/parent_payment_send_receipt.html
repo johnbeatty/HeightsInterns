@@ -1,0 +1,159 @@
+---
+title: "Thank you for your order"
+bodyClass: bg-accent-light
+---
+
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-150 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <if condition="page.env !== 'production'">
+                            <img src="logo.png" width="600" alt="Logo">
+                          </if>
+                        </a>
+                      </div>
+                      
+                      <div class="leading-30 sm:leading-16">&zwnj;</div>
+
+                      <table class="w-full">
+                        <tr>
+                          <td class="px-16 sm:p-0">
+                            <h1 class="m-0 text-3xl sm:text-40px leading-14 sm:leading-11 text-center text-accent-dark">
+                              Payment Receipt
+                            </h1>
+                            <div class="leading-6 sm:leading-4">&zwnj;</div>
+                            <p class="m-0 text-base leading-6 text-gray-dark">Thank you! Your payment has been processed.</p>
+                            <div class="leading-6 sm:leading-4">&zwnj;</div>
+                            
+                          </td>
+                        </tr>
+                      </table>
+
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-center text-gray-footer">
+                        Checkout ID #<%= @checkout.id %>
+                      </p>
+                      <p class="m-0 text-base leading-6 text-center text-gray-footer">
+                        Transaction ID #<%= @checkout.diamond_mind_result.dm_transaction_id %>
+                      </p>
+                      <div class="leading-3 sm:leading-2">&zwnj;</div>
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+
+                      <table class="w-full">
+                        <tr>
+                          <td class="py-8 px-6 rounded bg-white">
+                            <h3 class="m-0 text-base leading-6 font-normal text-gray-dark">Details</h3>
+                            <div class="leading-6">&zwnj;</div>
+                            <table class="w-full text-gray-dark">
+                              <tr>
+                                <td class="w-1/2 text-base leading-6 text-gray-footer align-top">Student Name</td>
+                                <td class="w-1/2 text-base leading-6 font-bold text-right align-top"><%= @parent_payment.student_name %></td>
+                              </tr>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/2 text-base leading-6 text-gray-footer align-top">What</td>
+                                <td class="w-1/2 text-base leading-6 font-bold text-right align-top">
+                                  <%= @parent_payment.parent_payable.title %>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/2 text-base leading-6 text-gray-footer align-top">Cost</td>
+                                <td class="w-1/2 text-base leading-6 font-bold text-right align-top"><%= number_to_currency( @parent_payment.amount_paid / 100.00 ) %></td>
+                              </tr>
+                              <% if @checkout.credit_card? %>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/2 text-base leading-6 text-gray-footer align-top">Fee</td>
+                                <td class="w-1/2 text-base leading-6 font-bold text-right align-top"><%= number_to_currency( @checkout.cc_fee / 100.00 ) %></td>
+                              </tr>
+                              <% end %>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/2 text-base leading-6 text-gray-footer align-top">Date</td>
+                                <td class="w-1/2 text-base leading-6 font-bold text-right align-top"><%= @parent_payment.created_at.in_time_zone('EST').strftime('%B %e, %Y') %></td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>      
+
+                      <div class="leading-4 sm:leading-2">&zwnj;</div>
+
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+
+                      <div class="leading-3 sm:leading-2">&zwnj;</div>
+
+                      <h2 class="m-0 font-normal text-28px sm:text-xl leading-9 sm:leading-7 text-gray-dark">Customer information</h2>
+
+                      <div class="leading-12 sm:leading-6">&zwnj;</div>
+
+                      <table class="w-full">
+                        <tr>
+                          <th class="w-1/2 sm:w-full sm:block sm:pb-8 font-normal text-left align-top">
+                            <h4 class="m-0 mb-2 text-base leading-6 text-gray-dark">Address</h4>
+                            <p class="m-0 text-base leading-6 text-gray-dark">
+                              <%= @checkout.first_name %> <%= @checkout.last_name %>
+                              <br><%= @checkout.address1 %>
+                              <% unless @checkout.address2.nil? or @checkout.address2.blank? %>
+                                <br><%= @checkout.address2 %>
+                              <% end %>
+                              <br> <%= @checkout.city %>, <%= @checkout.state %>&nbsp;<%= @checkout.postal_code %>
+                          
+                            </p>
+                          </th>
+                          <th class="w-1/2 sm:w-full sm:block font-normal text-left align-top">
+                            <h4 class="m-0 mb-2 text-base leading-6 text-gray-dark">Contact Information</h4>
+                            <p class="m-0 text-base leading-6 text-gray-dark">
+                              <%= @checkout.phone_number %>
+                              <br><%= @checkout.email %>
+                            </p>
+                          </th>
+                        </tr>
+                      </table>
+
+                      <div class="leading-16">&zwnj;</div>
+
+                      <component src="src/components/footer.html" />
+
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

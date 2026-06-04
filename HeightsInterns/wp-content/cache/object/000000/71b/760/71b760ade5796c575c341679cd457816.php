@@ -1,0 +1,23 @@
+��3U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:2859;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-09-01 07:10:55";s:13:"post_date_gmt";s:19:"2012-09-01 11:10:55";s:12:"post_content";s:3725:"<h3 style="text-align: left" align="center"><strong>Organization of Class</strong></h3>
+This course is organized on a quarterly basis. Each section studied during the year aims to help students understand and assimilate the Revelation of Jesus Christ in Sacred Scripture and the Tradition of the Catholic Church in its moral, doctrinal, and spiritual dimensions. We will read the <em>Gospel of St. Mark </em>each day in class. Additionally, we will read short sections of the Old Testament in order to appreciate better the Messianic prophecies and Our Lord’s fulfillment of them. This course’s content conforms to the catechetical framework approved by the United States Conference of Catholic Bishops.
+
+<strong>Quarter One</strong>: How Do We Know About God?;<strong> </strong>the thirst and desire for God; God revealed in many ways; by creation; Aquinas’ Five Ways of proving the existence of God; by Divine Revelation; Jesus Christ, the first and the last, the definitive Word of Revelation; the transmission of Divine Revelation.
+
+<strong>Quarter Two</strong>: About Sacred Scripture<strong>; </strong>Divine Inspiration; how the Bible came to be; Sacred Scripture in the life of the Church; understanding Scripture<strong>; </strong>authentic interpretation of the Bible is the responsibility of the teaching office of the Church; Criteria for interpreting the Sacred Scripture; senses of Scripture; the Bible in relation to science and history; ancillary approaches to Scripture.
+
+<strong>Quarter Three</strong>: Overview of the Bible<strong> </strong>Old Testament; New Testament; the unity of the Old Testament and the New Testament; the Gospels occupy the central place in Scripture; three stages in the formation of the Gospels; challenges; is the Bible always literally true?; God continues to speak to us through Scripture; why do Catholics maintain beliefs and practices that are not in the Bible?; why do some people try to change what the Church teaches about Jesus Christ?
+
+<strong>Quarter Four</strong>:<strong> </strong>Who is Jesus Christ?; what is faith in general?; faith in Jesus Christ leads to discipleship; the relationship between faith and religion; Jesus Christ’s Revelation About God; Mystery of the Incarnation; the Revelation of Jesus about God; the mystery of the Holy Trinity; the Mystery of the Incarnation; the development of Trinitarian theology in the early councils of the Church; unique role of Mary, the Mother of God; Jesus Christ Teaches us about ourselves; Jesus Christ reveals the Father to us, who we are, and our call to holiness; Challenges<strong>; </strong>How can people say that God is good if suffering and evil are present in the world?
+<h3 style="text-align: left" align="center"><strong>Requirements</strong></h3>
+1.A neat, well-organized notebook will be 15% of the class grade. Class notes, definitions, historical outlines, prayers studied, and drafts of essays will be done in this notebook.
+
+2.Quizzes on our reading of the Gospel of St. Mark will be 10% of the grade.
+
+3.Tests will include memorization and essay, and will be 75% of the grade.
+<h3 style="text-align: left" align="center"><strong>Texts</strong></h3>
+<p style="text-align: left" align="center"><em>The Holy Bible, RSV</em></p>
+<p style="text-align: left" align="center"><em>The Gospel of St. Mark, RSV</em></p>
+<p style="text-align: left" align="center"><em>The First Letter of St. John</em></p>
+<p style="text-align: left" align="center">Fulton Sheen’s<em> Life of Christ</em></p>
+<p style="text-align: left" align="center">Frank Sheed’s<em> Theology for Beginners</em></p>
+<p style="text-align: left">Edward Sri’s<em> Dawn of the Messiah: The Coming of Christ in Scripture</em></p>";s:10:"post_title";s:17:"Freshman Religion";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:17:"freshman-religion";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-09-01 07:10:55";s:17:"post_modified_gmt";s:19:"2012-09-01 11:10:55";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:2511;s:4:"guid";s:36:"http://www.heights.edu/?page_id=2859";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

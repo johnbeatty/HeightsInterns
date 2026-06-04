@@ -1,0 +1,39 @@
+1�4U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:2883;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-09-01 07:33:28";s:13:"post_date_gmt";s:19:"2012-09-01 11:33:28";s:12:"post_content";s:7017:"<h3><strong>Course Description and Objectives</strong></h3>
+This course further develops the student’s ability to use the Spanish language by actively teaching and exercising Spanish pronunciation, reading and speaking skills.  The <em>Curso Segundo </em>book is followed as a topical guide.  Students’ skills are developed and practiced through speaking, reading and writing in Spanish.  The course develops good listening, writing and speaking habits, not only in Spanish, but also in general.  The student develops his Spanish pronunciation, grammar, reading and writing skills.  He learns intermediate poetry, songs and prayers in Spanish.  The course also further exposes the student to Spanish culture and traditions through the observation of major holidays and events in the Spanish-speaking world and the use of <em>Susana y Javier en Sur América</em> specifically to give the student a “tour” of South America.  Additional readings and current material from a variety of sources is introduced and practiced each week.  The class is taught entirely in Spanish (no English is spoken in the classroom), so the student learns good Spanish through the repetitive use of the language. At the end of the course the student will be able to successfully conduct an intermediate level conversation in Spanish, and use his Spanish successfully in a Spanish speaking country.
+<h3><strong>Texts</strong></h3>
+<em>Curso Segundo</em>. (2 ed.) (ISBN978-1-56765-482-0)
+
+<em>Susana y Javier en Sudamérica</em>. (2 ed.) (ISBN 0-87720-131-5)
+
+Daily news articleas and material available on the Internet from publishers in Spain, South America and the United States.
+<h3><strong>Outline of Topics Covered</strong></h3>
+<ul>
+	<li>Pronunciation:  A significant amount of time is spent at the beginning of the year and each week to ensure the students maintains good listening and speaking habits in the language.  This course emphasizes the pronunciation of the individual letters and words to ensure good skills in the pronunciation of the Spanish language.  As skills develop, phrases and sentences are practiced.  Without good pronunciation good communication is not possible, so the student learns and develops good speaking skills.</li>
+	<li>Intermediate Vocabulary:  In order to hold a conversation a certain minimum number of types of words need to be available to the speaker.   Without this basic group of words, more complex conversation and writing cannot develop.  This course emphasizes the development of basic vocabulary groups such as: numbers, dates, colors, the school, work, the restaurant, and the house. Other topics are introduced to ensure the student develops a basic repertoire.</li>
+	<li>Social conversations:  The student learns how to speak in Spanish in simple social situations such as the classroom, greetings, the restaurant, the store, etc.  This enables the student to actually successfully participate in a number of daily activities in Spanish.</li>
+	<li>Classroom phraseology:  In order to successfully participate in classroom activities students will learn a series of words and phrases used frequently in Spanish classrooms, and which can be applied to any number of routine social situations.</li>
+	<li>How to speak in the present:  Since the present tense contains the greatest number of irregularities a thorough review of this tense is conducted in order to re-affirm the student’s ability with this very important skill.  Specific irregular forma are covered as well as forms of formal and familiar commands.</li>
+	<li>How to speak in the past:  The two simple tenses have a large number of irregularities so a more in-depth study and comparison of these tenses is accomplished.   The complex tenses are introduced and mastered.</li>
+	<li>How to speak in other tenses.  The future, conditional and progressive tenses are introduced and exercised well.  The difference between true and hypothetical situations  is learned.  Verbs that are difficult to differentiate are reviewed and mastered.</li>
+	<li>Word types: Further work on the use of nouns, pronouns, verbs, adjectives, pronouns, prepositions, exclamations, and commands is introduced and mastered.  Emphasis is placed on comparing the use of these word types in different situations.  Reflexive pronouns are introduced. Other special grammar topics are resolved.</li>
+	<li>Grammatical Structures:  Throughout the course the student is exposed to a variety of grammatical structures that facilitate and amplify their Spanish communication skills.</li>
+	<li>Spanish culture:  Through the use of <em>Susana y Javier en Sudamérica</em> and other works, the student travels around Spain and visits major places of historical or cultural interest.  He learns the source of some Spanish traditions and customs, and other details of daily Spanish living.  Some idioms and figures of speech are learned.  By the end of the course the student is capable of using not just textbook Spanish but also colloquial and idiomatic phrases to amplify and enrich their Spanish communication skills.</li>
+</ul>
+<h3><strong>Course Requirements</strong></h3>
+In this course the student is expected to aggressively pursue his development of Spanish language skills and will be graded on his ability to:
+<ul>
+	<li>Actively participate in the daily discussion and activities in the classroom.</li>
+	<li>Take good, clear, concise notes of the material presented.</li>
+	<li>Demonstrate good repetitive routine practice of the material through the successful completion of homework.</li>
+	<li>Demonstrate meaningful knowledge of the material through high performance levels on quizzes, tests, and essays.</li>
+	<li>Successfully make oral presentations of memorizations and essays.</li>
+</ul>
+<h3><strong>Successful Students</strong></h3>
+Since this course actively develops the student’s language capability through repetitive practice and participation, the successful student will:
+<ul>
+	<li>Consistently participate actively in class.</li>
+	<li>Practice the learned skills through the purposeful and timely completion of homework.</li>
+	<li>Practice their spoken Spanish regularly.</li>
+	<li>Actively seek help from the teacher during the school day, or after school.  The teacher is available for assistance at any time.  Neither student nor parents should ever hesitate to contact the teacher for resolution of any difficulty.</li>
+	<li>Realize that a second language is a whole new universe.  The ability to speak in two or more languages is elemental in Europe and the use of Spanish in the United States on a daily basis has become a reality; that the skills and habits used to successfully learn a second language can be used in any new learning endeavor.  The ability to use Spanish well greatly enhances his ability to seek sources of strength and beauty.  That it empowers the student to more richly participate in all facets of a society that seeks the continual growth of man.</li>
+</ul>";s:10:"post_title";s:10:"Spanish II";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:10:"spanish-ii";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-09-01 07:33:28";s:17:"post_modified_gmt";s:19:"2012-09-01 11:33:28";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:2511;s:4:"guid";s:36:"http://www.heights.edu/?page_id=2883";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

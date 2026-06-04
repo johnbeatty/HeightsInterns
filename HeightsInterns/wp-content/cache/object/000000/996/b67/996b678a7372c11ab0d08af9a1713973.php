@@ -1,0 +1,17 @@
+��&U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:6057;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2013-10-10 12:51:12";s:13:"post_date_gmt";s:19:"2013-10-10 16:51:12";s:12:"post_content";s:2441:"<em>By Tom Cox</em>
+
+One of the greatest rewards for a teacher is positive parental feedback. I love it when parents tell me, “Mr. Cox, my son’s favorite course is Latin! Who’d have thought he’d love Latin!?” While I am less surprised than they are, I am glad to hear the results have filtered all the way home. So what are we doing in Latin in the middle school that is so different? Well, we’re bringing it back to life.
+
+Back to life!? But I took dry and dusty Latin, and we all know it’s dead!
+<blockquote>Latin’s a dead language
+<p style="text-align: justify">As dead as dead can be</p>
+First it killed the Romans
+
+And now it’s killing me!</blockquote>
+Though I know this ditty, I disagree with it wholeheartedly. Latin, like any language, was and is used for communication. Many wise men communicated in Latin and have left their writings to us. The fact that all of these wise men are dead, does not preclude us from learning to speak it as they did. If a language is communicative, why not speak and hear it, as well as read and write it?
+
+<a href="http://heightsinterns.com/wp-content/uploads/2013/10/Student-in-Latin4.jpg"><img class="size-medium wp-image-6058 alignright" alt="Student-in-Latin" src="http://heightsinterns.com/wp-content/uploads/2013/10/Student-in-Latin4-300x199.jpg" width="300" height="199" /></a>
+
+Well, that is exactly what we do here at the Heights and to great effect. I have piqued the interest of my kinetic learners and my aural learners, while still keeping enough reading and writing to please the visual learners.  We command each other, we obey each other, we ask questions, we perform skits, we count, and we play in Latin. I love the energy it brings to the language and the engagement of the boys as they make it their own. Having to ask things like “Magīster, quid significat…?” or “Licetne mihi…”, increases the boys’ command of the grammar, but more importantly allows them to participate in class in LATIN. They know the parts of the classroom in Latin, they learn how to ask permission to go to the bathroom, get a tissue, or ask for help. They are glad to have the fall back phrases of “Nōn intellegō” (I don’t understand) and “Nesciō” (I don’t know!).
+
+Overall, we speak Latin at the Heights not because we hope Caesar comes back to life and we can speak with him. Rather than learning to speak, I prefer to say that we are speaking to learn.";s:10:"post_title";s:27:"Living Latin at the Heights";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:6:"closed";s:13:"post_password";s:0:"";s:9:"post_name";s:20:"living-latin-heights";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2013-10-10 12:51:12";s:17:"post_modified_gmt";s:19:"2013-10-10 16:51:12";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:0;s:4:"guid";s:30:"http://www.heights.edu/?p=6057";s:10:"menu_order";i:0;s:9:"post_type";s:4:"post";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

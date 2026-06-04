@@ -1,0 +1,24 @@
+�zU<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":23:{s:2:"ID";s:4:"7768";s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2013-06-06 14:07:22";s:13:"post_date_gmt";s:19:"2013-06-06 18:07:22";s:12:"post_content";s:3966:"<em>Happy Last Day of School Everyone! As we head off for Summer vacaion, 5th Grade Teacher Mr. Tom Steenson offers a few words of advice on how to make the break both relaxing AND productive: </em>
+
+<a href="http://heightsinterns.com/wp-content/uploads/2013/06/052413-121-heights2.jpg"><img class="wp-image-5214 alignright" alt="052413-121 heights" src="http://heightsinterns.com/wp-content/uploads/2013/06/052413-121-heights2.jpg" width="336" height="223" /></a>
+
+<strong>1. Help him to choose the real.</strong>
+
+The lure of the electronic screen is strong, especially during the hot and humid days of a D.C. summer. Yet, in nearly every case, it is preferable for a boy to have connections with what is real, tangible, and natural, over that which is virtual and artificial. Just as the human body thrives on natural and whole foods, so also does the mind (and soul) excel when the person is in contact with the natural things of the world. Watching a nature documentary? Ten times better is to get outside, and observe, dig, and find a real living thing. Playing chess against a computer is one thing, but playing against a real-life opponent, with all of the social interaction that goes along with it, is much to be preferred. When our eyes are turned towards a screen, oftentimes, we’re missing face-to-face contact with someone. Help your son to cut the power cord, and chose the real over the virtual this summer. The benefits will be measureable, and will make him a more well-rounded person.
+
+<img class="wp-image-5216 alignleft" alt="IMG_4625" src="http://heightsinterns.com/wp-content/uploads/2013/06/IMG_46254.jpg" width="269" height="403" />
+
+<strong>2. Give him time to do nothing.</strong>
+
+Not that we want our sons actually to be doing nothing . . . but there is a lot to be said for leaving some gaps in the day, for your son to find good and healthy means of filling those gaps. Let him find time to watch the clouds, observe birds, look at the stars. Rather than having an over-scheduled summer season, he may chose to work on an athletic skill on his own initiative. As necessity is the mother of invention, if you give a boy enough time to do nothing (and a little guidance) he can find a good something with which to fill that time. You can start, by leaving him holes to fill.
+
+<strong>3. Encourage him to look outside of himself.</strong>
+
+Summer’s relative lack of structure offers many opportunities for the use (or abuse) of free time. Too often, our society encourages us to relax, entertain ourselves, and look inwards for some need to be filled. What’s missing in the modern approach is honing one’s sight to the needs of others. This is greatly to our detriment, as in a very real way, we are meant to be a gift to those around us. Whether it is volunteering at a food pantry, mowing an elderly neighbor’s lawn (free of charge), or teaching a younger sibling to read, your son has many chances to make himself to be a real gift to someone. So with summertime’s natural freedoms, help your son to recognize those opportunities - point them out, encourage him to act, and then step back and watch him give of himself.
+
+<strong>4. Remind him to work the body and the soul.</strong>
+
+Summer has always been a season of physical activity, which fits in well with the warm weather and long daylight hours. Do not forget, however, the needs of the soul. With his extra free time, your son could easily add in fifteen minutes of prayer, time spent in the Presence of Our Lord. It may take more effort without the structure of a school day, but the payoff – a young man who is aspiring and working to grow in holiness – is certainly worth it.
+
+&nbsp;
+<p style="text-align: center"><strong><a href="http://heightsinterns.com/wp-content/uploads/2013/06/IMG_47314.jpg"><img class="aligncenter" alt="IMG_4731" src="http://heightsinterns.com/wp-content/uploads/2013/06/IMG_47314.jpg" width="480" height="320" /></a></strong></p>";s:10:"post_title";s:54:"Four ways for your son to have an incredible summer...";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:6:"closed";s:13:"post_password";s:0:"";s:9:"post_name";s:51:"four-ways-for-your-son-to-have-an-incredible-summer";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2013-06-06 14:07:22";s:17:"post_modified_gmt";s:19:"2013-06-06 18:07:22";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";s:1:"0";s:4:"guid";s:30:"http://www.heights.edu/?p=5213";s:10:"menu_order";s:1:"0";s:9:"post_type";s:4:"post";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";}}

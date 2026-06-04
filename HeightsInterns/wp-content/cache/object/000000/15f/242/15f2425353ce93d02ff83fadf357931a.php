@@ -1,0 +1,1 @@
+ÿÛ1U<?php exit; ?>a:1:{s:7:"content";a:3:{s:14:"_morepasswords";a:1:{i:0;s:6:"a:0:{}";}s:17:"_wp_page_template";a:1:{i:0;s:7:"default";}s:19:"_scoper_last_parent";a:1:{i:0;s:4:"5848";}}}

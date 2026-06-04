@@ -1,0 +1,1 @@
+24U<?php exit; ?>a:1:{s:7:"content";a:7:{s:17:"_wp_page_template";a:1:{i:0;s:7:"default";}s:5:"views";a:1:{i:0;s:4:"1258";}s:14:"_scoper_custom";a:1:{i:0;s:1:"1";}s:10:"_edit_last";a:1:{i:0;s:1:"1";}s:16:"gce_retrieve_max";a:1:{i:0;s:2:"25";}s:14:"_morepasswords";a:1:{i:0;s:6:"a:0:{}";}s:10:"_edit_lock";a:1:{i:0;s:12:"1412008466:1";}}}

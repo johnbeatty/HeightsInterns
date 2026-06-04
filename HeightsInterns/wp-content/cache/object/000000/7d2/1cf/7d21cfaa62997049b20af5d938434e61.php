@@ -1,0 +1,1 @@
+pÿ3U<?php exit; ?>a:1:{s:7:"content";s:50:"B.A. Calvin College; J.D. University of Notre Dame";}

@@ -1,0 +1,45 @@
+---
+title: "Crescite Week Selection and Payment"
+bodyClass: bg-accent-light
+---
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-150 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <if condition="page.env !== 'production'">
+                            <img src="logo.png" width="600" alt="Logo">
+                          </if>
+                        </a>
+                      </div>
+                      
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <div class="m-0 text-base leading-6 text-gray-dark">
+
+                        <%= sanitize( @merged_html ) %>
+
+                      </div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <component src="src/components/footer.html" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

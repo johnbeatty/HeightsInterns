@@ -1,0 +1,1 @@
+rR3U<?php exit; ?>a:1:{s:7:"content";a:5:{s:5:"views";a:1:{i:0;s:3:"487";}s:10:"_edit_last";a:1:{i:0;s:1:"1";}s:17:"_wp_page_template";a:1:{i:0;s:7:"default";}s:14:"_scoper_custom";a:1:{i:0;s:1:"1";}s:14:"_morepasswords";a:1:{i:0;s:6:"a:0:{}";}}}

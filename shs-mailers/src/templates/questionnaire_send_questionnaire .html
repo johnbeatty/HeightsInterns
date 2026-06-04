@@ -1,0 +1,90 @@
+---
+title: "School Attendance and Daily Home Screening"
+bodyClass: bg-accent-light
+---
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-150 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <if condition="page.env !== 'production'">
+                            <img src="logo.png" width="600" alt="Logo">
+                          </if>
+                        </a>
+                      </div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <table class="w-full">
+                        <tr>
+                          <td class="px-16 sm:p-0">
+                            <h1 class="m-0 text-4xl sm:text-40px leading-14 sm:leading-11 text-center text-heightsRed">
+                              School Attendance and Daily Home Screening
+                            </h1>
+                          </td>
+                        </tr>
+                      </table>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">
+                        Dear Parent,
+                        </p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">
+                        Please only complete this form EACH DAY if your son will be physically or virtually absent from a class,
+                        practice, or school activity for any reason. If you completed the form previously and your son is still absent,
+                        the form should be submitted for each day he is absent.
+                      </p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      
+                      <p class="m-0 text-base leading-6 text-gray-dark">
+                        The ongoing efforts to allow on-campus instruction relies on the willingness of parents to keep their sons at
+      home whenever symptoms of a COVID-19 like illness are present. If you wish to review the Maryland Department of
+      Health’s document for further information on symptoms and testing it is available
+      <a href="https://phpa.health.maryland.gov/Documents/School%20Response%20to%20a%20Case%20of%20COVID-19_8.28.2020.pdf">here</a>,
+      otherwise please proceed to fill out your son’s absentee form below.
+      
+                      </p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">
+                        Thank you.
+                      </p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <h2 class="m-0 font-normal text-7px sm:text-xl leading-9 sm:leading-7 text-gray-dark">Action</h2>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">Please click this link to access the parent portion of our secure website.</p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <div class="text-center">
+                      <a href="<%= parents_validate_url(validation_key: @parent_login_key.key) %>"
+                        class="inline-block sm:block py-4 px-12 rounded text-4 leading-full font-bold text-center no-underline text-white bg-heightsRed hover:bg-heightsRedDark"
+                      ><!--[if mso]><i style="letter-spacing: 48px; mso-font-width: -100%; mso-text-raise:30px;">&nbsp;</i><![endif]--><span style="mso-text-raise: 15px;">Login to Parent Portal</span><!--[if mso]><i style="letter-spacing: 48px; mso-font-width: -100%;">&nbsp;</i><![endif]--></a>
+                      </div>
+                      <div class="leading-12 sm:leading-6">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">If the link doesn't work, you can copy and paste this URL in any browser: <%= parents_validate_url(validation_key: @parent_login_key.key) %></p>
+                      <div class="leading-8 sm:leading-4">&zwnj;</div>
+
+                      <p class="m-0 text-sm leading-5 text-accent-footer">You're getting this email because you have a student at <a href="https://heights.edu">The Heights School</a> and you've requested access to the parent portal.</p>
+                      <component src="src/components/footer.html" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

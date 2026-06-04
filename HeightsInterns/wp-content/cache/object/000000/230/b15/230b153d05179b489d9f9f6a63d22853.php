@@ -1,0 +1,1 @@
+Î9+U<?php exit; ?>a:1:{s:7:"content";s:62:"http://heightsinterns.com/wp-includes/images/media/default.png";}

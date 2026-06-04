@@ -1,0 +1,121 @@
+---
+title: "Height School Progress Report"
+bodyClass: bg-accent-light
+---
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-175 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <else>
+                            <img src="logo.png" width="600" alt="Logo">
+                          </else>
+                        </a>
+                      </div>
+                      <div class="leading-8 sm:leading-4">&zwnj;</div>
+                      <div class="text-center">
+                        <if condition="page.env === 'production'">
+                        <% if @student.picture.attached? %>
+                          <img class="rounded-full sm:w-20" src="<%= url_for(@student.picture.variant(:thumb) ) %>" alt="">
+                        <% end %>
+                        </if>
+                        <else>
+                          <img src="avatar.png" width="100" alt="Smiles Davis" class="rounded-full sm:w-20">
+                        </else>
+                      </div>
+                      <div class="leading-30 sm:leading-16">&zwnj;</div>
+
+                      <table class="w-full">
+                        <tr>
+                          <td class="px-12 sm:p-0">
+                            <h1 class="m-0 text-5xl sm:text-40px leading-14 sm:leading-11 text-center text-accent-dark">
+                              <% if @progress_report.record_course %>
+                                Class Progress Report for <%= @student.first_name %> <%= @student.last_name %>
+                              <% else %>
+                                Academic Progress Report for <%= @student.first_name %> <%= @student.last_name %>
+                              <% end %>
+                            </h1>
+                          </td>
+                        </tr>
+                      </table>
+                      
+                      
+
+                      <div class="leading-12 sm:leading-32">&zwnj;</div>
+                     
+                      <p class="m-0 text-base leading-6 text-center text-gray-dark"><%= Date.today.in_time_zone('EST').strftime("%B %d, %Y") %></p>
+                      <table>
+                        <thead>
+                          <tr>
+                            <th class="w-1/5">
+                              <strong>Teacher</strong>
+                            </th>
+                            <th class="w-1/6">
+                              <strong>Class</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Grade</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>%</strong>
+                            </th>
+                            <th class="tg-8dkq">
+                              <strong>Optional Comment</strong>
+                            </th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <% @entries.each do |entry| %>
+                            <% if entry.record_progress_report_entries.where(record_student_id: @student.id, record_progress_report_id: @progress_report.id).count > 0 %>
+                              <% entry_record = entry.record_progress_report_entries.where(record_student_id: @student.id, record_progress_report_id: @progress_report.id).first %>
+                              <tr class="mb-1 border-b">
+                                <td class="m-0 text-base leading-6 text-left text-gray-dark"><%= entry.record_staffs.pluck(:preferred_name, :last_name).join(" ") %></td>
+                                <td class="m-0 text-base leading-6 text-left text-gray-dark">
+                                  <%= entry.name %><br />
+                                  (<%= render RecordCourseDateComponent.new( scheduled_time: entry.meeting_time, school: entry.school, compact: true ) %>)
+                                </td>
+                                <tdm-0 text-base leading-6 text-center text-black><%= entry_record.letter_grade %></tdm-0>
+                                <td class="m-0 text-base leading-6 text-center text-black"><%= entry_record.grade %></td>
+                                <td class="m-0 text-base leading-6 text-left text-gray-dark">
+                                  <% if entry_record.comment %>
+                                    <%= entry_record.comment.html_safe %>
+                                  <% end %>
+                                </td>
+                              </tr>
+                            <% end %>
+                          <% end %>
+                        </tbody>
+                      </table>
+                      <% unless @progress_report.record_course %>
+                        <p>
+                          <ul>
+                            <li>Some teachers contact parents directly by email or phone. In these cases, the grade and percentage will be left blank, and the comment section will detail how that teacher will contact you.</li>
+                            <li>If you have any questions, please do not hesitate to call your son's teacher at your convenience.</li>
+                            <li>Please do not reply to this email.</li>
+                          </ul>
+                        </p>
+                      <% end %>
+                      <div class="leading-16">&zwnj;</div>
+                      <component src="src/components/footer.html" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

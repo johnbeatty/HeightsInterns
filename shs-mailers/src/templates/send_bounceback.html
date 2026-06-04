@@ -1,0 +1,147 @@
+---
+title: "Mailing List Bounce Back"
+preheader: "<%= @preheader %>"
+bodyClass: bg-accent-light
+---
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-150 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <if condition="page.env !== 'production'">
+                            <img src="logo.png" width="600" alt="Logo">
+                          </if>
+                        </a>
+                      </div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <table class="w-full">
+                        <tr>
+                          <td class="px-16 sm:p-0">
+                            <h1 class="m-0 text-3xl sm:text-40px leading-3 sm:leading-10 text-center text-heightsRed">
+                              Mailing List Bounce Back
+                            </h1>
+                          </td>
+                        </tr>
+                      </table>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <table class="w-full">
+                        <tr>
+                          <td class="py-8 px-6 rounded bg-white">
+                            <h3 class="m-0 text-base leading-6 font-normal text-gray-dark">Email details</h3>
+                            <div class="leading-6">&zwnj;</div>
+                            <table class="w-full text-gray-dark">
+                              <tr>
+                                <td class="w-1/4 text-base leading-6 text-gray-footer align-top">From</td>
+                                <td class="w-3/4 text-base leading-6 font-bold text-right align-top"><%= @inbound_email.mail['from'] %></td>
+                              </tr>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/4 text-base leading-6 text-gray-footer align-top">To</td>
+                                <td class="w-3/4 text-base leading-6 font-bold text-right align-top"><%= @inbound_email.mail['to'] %></td>
+                              </tr>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/4 text-base leading-6 text-gray-footer align-top">Subject</td>
+                                <td class="w-3/4 text-base leading-6 font-bold text-right align-top"><%= @inbound_email.mail['subject'] %></td>
+                              </tr>
+                              <tr>
+                                <td class="py-4" colspan="2">
+                                  <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="w-1/4 text-base leading-6 text-gray-footer align-top">Body</td>
+                                <td class="w-3/4 text-base leading-6 font-bold text-left align-top">
+                                  <% if @inbound_email.mail.multipart? %>
+                                    <% @inbound_email.mail.parts.each_with_index do |part, index| %>
+                                      <div class="py-4 sm:py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+                                        <% if ! part.attachment? %>
+                                          <% if part.multipart? %>
+                                            <dt class="text-sm font-medium text-gray-500">Message</dt>
+                                            <dd class="mt-1 text-sm text-gray-900 sm:mt-0 sm:col-span-2">
+                                              <% inner_part = part.parts.last %>
+                                              <div class="py-4 sm:py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+                                                <dd class="mt-1 text-sm text-gray-900 sm:mt-0 sm:col-span-2">
+                                                  <%= sanitize( inner_part.body.decoded).html_safe %>
+                                                </dd>
+                                              </div>
+                                            </dd>
+                                          <% else %>
+                                            <dt class="text-sm font-medium text-gray-500">Message</dt>
+                                            <dd class="mt-1 text-sm text-gray-900 sm:mt-0 sm:col-span-2">
+                                              <%= sanitize( part.body.decoded ).html_safe %>
+                                            </dd>
+                                          <% end %>
+                                        <% end %>
+                                      </div>
+                                    <% end %>
+                                  <% end %>
+                                </td>
+                                <% if @inbound_email.mail.has_attachments? %>
+                                  <tr>
+                                    <td class="w-1/4 text-base leading-6 text-gray-footer align-top">Attachments</td>
+                                    <td class="w-3/4 text-base leading-6 font-bold text-left align-top">
+                                      <ul role="list" class="border border-gray-200 rounded-md divide-y divide-gray-200"></ul>
+                                        <% @inbound_email.mail.attachments.each_with_index do |part, index| %>
+                                          <li class="pl-1 pr-1 py-1 flex items-center justify-between text-sm">
+                                            <div class="w-0 flex-1 flex items-center">
+                                              <!-- Heroicon name: solid/paper-clip -->
+                                              <svg class="flex-shrink-0 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                                <path fill-rule="evenodd" d="M8 4a3 3 0 00-3 3v4a5 5 0 0010 0V7a1 1 0 112 0v4a7 7 0 11-14 0V7a5 5 0 0110 0v4a3 3 0 11-6 0V7a1 1 0 012 0v4a1 1 0 102 0V7a3 3 0 00-3-3z" clip-rule="evenodd" />
+                                              </svg>
+                                              <span class="ml-2 flex-1 w-0 truncate"> <%= part.content_type_parameters['filename'] %><%= part.content_type_parameters['name'] %> </span>
+                                            </div>
+                                          </li>
+                                        <% end %>
+                                    </ul>
+                                    </td>
+                                  </tr>
+                                <% end %>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                      <div class="leading-4 sm:leading-40">&zwnj;</div>
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                      <div class="leading-3 sm:leading-2">&zwnj;</div>
+                      <h2 class="m-0 font-normal text-28px sm:text-xl leading-9 sm:leading-7 text-gray-dark">Action</h2>
+                      <div class="leading-3 sm:leading-6">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">Your email <strong><%= @email %></strong> doesn't have permission to send emails to <strong><%= @group.email_address %></strong>.</p>
+                      <div class="leading-3 sm:leading-6">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">Please contact technology@heights.edu if you believe this is a mistake.</p>
+                      <div class="leading-3 sm:leading-6">&zwnj;</div>
+                      
+                      <component src="src/components/footer.html" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

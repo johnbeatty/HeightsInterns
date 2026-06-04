@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <!--[if mso]>
+    <xml>
+      <o:officedocumentsettings>
+        <o:pixelsperinch>96</o:pixelsperinch>
+      </o:officedocumentsettings>
+    </xml>
+  <![endif]-->
+  <title>Height School Progress Report</title>
+  <style>
+    .hover-no-underline:hover {
+      text-decoration-line: none !important;
+    }
+    @media (max-width: 600px) {
+      .sm-w-full {
+        width: 100% !important;
+      }
+      .sm-w-20 {
+        width: 80px !important;
+      }
+      .sm-p-6 {
+        padding: 24px !important;
+      }
+      .sm-p-0 {
+        padding: 0 !important;
+      }
+      .sm-leading-16 {
+        line-height: 64px !important;
+      }
+      .sm-leading-32 {
+        line-height: 128px !important;
+      }
+      .sm-leading-4 {
+        line-height: 16px !important;
+      }
+      .sm-leading-11 {
+        line-height: 44px !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; width: 100%; padding: 0; word-break: break-word; -webkit-font-smoothing: antialiased; background-color: #F7F7FA">
+  <div role="article" aria-roledescription="email" aria-label="Height School Progress Report" lang="en" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly">
+    <table style="width: 100%; font-family: Arial, sans-serif" cellpadding="0" cellspacing="0" role="presentation">
+      <tr>
+        <td align="center" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; background-color: #F7F7FA">
+          <table class="sm-w-full" style="width: 700px" cellpadding="0" cellspacing="0" role="presentation">
+            <tr>
+              <td class="sm-p-6" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; padding: 48px 20px">
+                <table style="width: 100%" cellpadding="0" cellspacing="0" role="presentation">
+                  <tr>
+                    <td style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly">
+                      <div style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; text-align: center">
+                        <a href="https://secure.heights.edu" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; text-decoration-line: none"> <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo" style="border: 0; max-width: 100%; vertical-align: middle; line-height: 100%">
+                        </a>
+                      </div>
+                      <div class="sm-leading-4" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; line-height: 32px">&zwnj;</div>
+                      <div style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; text-align: center"> <% if @student.picture.attached? %>
+                        <img class="sm-w-20" src="<%= url_for(@student.picture.variant(:thumb) ) %>" alt="" style="border: 0; max-width: 100%; vertical-align: middle; line-height: 100%; border-radius: 9999px">
+                        <% end %>
+                      </div>
+                      <div class="sm-leading-16" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly">&zwnj;</div>
+                      <table style="width: 100%" cellpadding="0" cellspacing="0" role="presentation">
+                        <tr>
+                          <td class="sm-p-0" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; padding-left: 48px; padding-right: 48px">
+                            <h1 class="sm-leading-11" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; text-align: center; font-size: 48px; line-height: 56px; color: #731010">
+                              <% if @progress_report.record_course %>
+                              Class Progress Report for <%= @student.first_name %> <%= @student.last_name %>
+                              <% else %>
+                              Academic Progress Report for <%= @student.first_name %> <%= @student.last_name %>
+                              <% end %>
+                            </h1>
+                          </td>
+                        </tr>
+                      </table>
+                      <div class="sm-leading-32" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; line-height: 48px">&zwnj;</div>
+                      <p style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; text-align: center; font-size: 16px; line-height: 24px; color: #4F5A68"><%= Date.today.in_time_zone('EST').strftime("%B %d, %Y") %></p>
+                      <table cellpadding="0" cellspacing="0" role="presentation">
+                        <thead>
+                          <tr>
+                            <th style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; width: 20%">
+                              <strong>Teacher</strong>
+                            </th>
+                            <th style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; width: 16.666667%">
+                              <strong>Class</strong>
+                            </th>
+                            <th style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; width: 8.333333%; text-align: center">
+                              <strong>Grade</strong>
+                            </th>
+                            <th style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; width: 8.333333%; text-align: center">
+                              <strong>%</strong>
+                            </th>
+                            <th style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly">
+                              <strong>Optional Comment</strong>
+                            </th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <% @entries.each do |entry| %>
+                          <% if entry.record_progress_report_entries.where(record_student_id: @student.id, record_progress_report_id: @progress_report.id).count > 0 %>
+                          <% entry_record = entry.record_progress_report_entries.where(record_student_id: @student.id, record_progress_report_id: @progress_report.id).first %>
+                          <tr>
+                            <td style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; text-align: left; font-size: 16px; line-height: 24px; color: #4F5A68"><%= entry.record_staffs.pluck(:preferred_name, :last_name).join(" ") %></td>
+                            <td style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; text-align: left; font-size: 16px; line-height: 24px; color: #4F5A68">
+                              <%= entry.name %><br>
+                              (<%= render RecordCourseDateComponent.new( scheduled_time: entry.meeting_time, school: entry.school, compact: true ) %>)
+                            </td>
+                            <tdm-0 text-base="" leading-6="" text-center="" text-black=""><%= entry_record.letter_grade %></tdm-0>
+                            <td style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; text-align: center; font-size: 16px; line-height: 24px; color: #000"><%= entry_record.grade %></td>
+                            <td style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; text-align: left; font-size: 16px; line-height: 24px; color: #4F5A68">
+                              <% if entry_record.comment %>
+                              <%= entry_record.comment.html_safe %>
+                              <% end %>
+                            </td>
+                          </tr>
+                          <% end %>
+                          <% end %>
+                        </tbody>
+                      </table>
+                      <% unless @progress_report.record_course %>
+                      <p style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly">
+                      </p>
+                      <ul>
+                        <li>Some teachers contact parents directly by email or phone. In these cases, the grade and percentage will be left blank, and the comment section will detail how that teacher will contact you.</li>
+                        <li>If you have any questions, please do not hesitate to call your son's teacher at your convenience.</li>
+                        <li>Please do not reply to this email.</li>
+                      </ul>
+                      <p style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly"></p>
+                      <% end %>
+                      <div style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; line-height: 64px">&zwnj;</div>
+                      <div style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; height: 1px; background-color: #d4d5d6; line-height: 1px">&nbsp;</div>
+                      <div class="sm-leading-4" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; line-height: 32px">&zwnj;</div>
+                      <p style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; font-size: 14px; line-height: 20px; color: #a0a6b0">
+                        Call us at 301.365.4300<br>
+                        Email us at <a href="mailto:technology@heights.edu" class="hover-no-underline" style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; color: #B31919; text-decoration-line: underline">technology@heights.edu</a>
+                      </p>
+                      <p style="font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly; margin: 0; font-size: 14px; line-height: 20px; color: #a0a6b0">
+                        10400 Seven Locks Rd.<br>
+                        Potomac, MD 20854
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

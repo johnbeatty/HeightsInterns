@@ -1,0 +1,94 @@
+---
+title: "Crescite Week Selection and Payment"
+bodyClass: bg-accent-light
+---
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-150 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <if condition="page.env !== 'production'">
+                            <img src="logo.png" width="600" alt="Logo">
+                          </if>
+                        </a>
+                      </div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <table class="w-full">
+                        <tr>
+                          <td class="px-16 sm:p-0">
+                            <h1 class="m-0 text-4xl sm:text-40px leading-14 sm:leading-11 text-center text-heightsRed">
+                              Crescite Week Selection and Payment
+                            </h1>
+                          </td>
+                        </tr>
+                      </table>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <div class="bg-gray-divider h-px leading-px">&nbsp;</div>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">Dear <%= @parent_salutation %>,</p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">We would like to confirm that <strong><%= @preferred_name %></strong> will be attending the <strong><%= @selected_trip %></strong> seminar for Crescite Week this year.</p>
+                      <% if @crescite_trip_selection.assigned_trip.cost > 0 %>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">Because the majority of the expenses for Crescite Week trips are incurred well in advance of the actual trips--due to transportation, accommodations, and admission reservations--<strong>we ask that you please pay in full by Wednesday, December 1, 2021</strong>.</p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">The payment due for the <%= @selected_trip %> trip is <strong><%= number_to_currency @trip_cost %></strong>.</p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">You may either:
+                          <ol>
+                            <li>Submit a check, made payable to The Heights School; OR</li>
+                            <li>Pay online through the School's secure portal, using either an electronic check or credit card, by selecting the link below.</li>
+                          </ol>
+                        </p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">If submitting a check, please include your son's name and <%= @selected_trip %> in the memo line. You may either drop payment off at the front desk or mail it to the School:</p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">10400 Seven Locks Road<br/>
+                          Potomac, MD 20854<br/>
+                          Attention: Crescite Week Trips.</p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">To pay your balance online, please select the following link to begin the payment process:</p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark"><%= link_to "Pay Online", @payment_link %></p>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">If you have any questions about the timing of your payment, please contact Bill James at&nbsp;<a href="mailto:wjames@heights.edu">wjames@heights.edu</a>&nbsp;or&nbsp;<a href="tel:3013650227">301-365-0227</a>&nbsp;x221.</p>
+                      <% else %>
+                        <div class="leading-6 sm:leading-4">&zwnj;</div>
+                        <p class="m-0 text-base leading-6 text-gray-dark">Your son's trip director will provide information on any incidental expenses (food, transportation, entry fees) that may be needed during the week of the trip. Costs will be minimal.</p>
+                      <% end %>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">If you have any specific questions about the trip, please contact the trip director. General questions about Crescite Week can be directed to Upper School Head Michael Moynihan.</p>
+                      <div class="leading-6 sm:leading-4">&zwnj;</div>
+                      <p class="m-0 text-base leading-6 text-gray-dark">
+                        Thank you,<br />
+                        Joe Syski<br />
+                        The Heights School<br />
+                        10400 Seven Locks Road<br />
+                        Potomac, MD 20854<br />
+                        <a href="tel:3013650227">301-365-0227</a> x103<br />
+                        <a href="mailto:jsyski@heights.edu">jsyski@heights.edu</a>
+                      </p>
+                      <div class="leading-16">&zwnj;</div>
+                      <component src="src/components/footer.html" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

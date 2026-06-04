@@ -1,0 +1,13 @@
+&w.U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:2300;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-05-15 10:00:23";s:13:"post_date_gmt";s:19:"2012-05-15 14:00:23";s:12:"post_content";s:1620:"<img class="alignright size-medium wp-image-4884" alt="Basketball" src="http://www.heights.edu/dev2/wp-content/uploads/2013/04/Basketball-300x199.jpg" width="300" height="199" />Improve your ability to make the team and then make the team better at this challenging, fun-filled camp.
+
+Players, grouped by age, receive instruction in the fundamentals of the game, and the virtues of a sportsman. Each boy competes in individual skill contests and team play. The week culminates in an awards ceremony honoring the outstanding campers of the session. Guest speakers, including college athletes and coaches, enhance the instruction at the camp. Younger players receive instruction in the fundamentals—from the backdoor cut to the layup, from boxing out to scoring with the game on the line. Older boys sharpen their skills for high level competition; they learn strength training techniques specific to basketball to increase explosiveness and quickness and to prevent injury. The Cavaliers basketball camp is a great place to learn the game and to prepare for the demands of varsity basketball in the Washington area.
+
+Dates: July 7 -11
+Hours: 9:00 am – 3:00 pm
+Ages: Boys, 6 – 14
+Fees: $305 per 1-week session
+Staff: Sunny Hemphill, varsity basketball coach at The Heights School.
+Contact: Sunny Hemphill at The Heights School, <a href="mailto:shemphill@heights.edu">shemphill@heights.edu</a>
+Notes: Usual dress is normal summer attire, including sneakers. Campers should bring a bag lunch and drink from home.
+
+<a href="https://thriva.activenetwork.com/Reg4/Form.aspx?IDTD=5707626&amp;RF=3709104&amp;mode=0"> </a>";s:10:"post_title";s:22:"Basketball Summer Camp";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:22:"basketball-summer-camp";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-05-15 10:00:23";s:17:"post_modified_gmt";s:19:"2012-05-15 14:00:23";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:231;s:4:"guid";s:36:"http://www.heights.edu/?page_id=2300";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

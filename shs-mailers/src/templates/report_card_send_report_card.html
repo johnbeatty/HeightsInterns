@@ -1,0 +1,154 @@
+---
+title: "Height School Progress Report"
+bodyClass: bg-accent-light
+---
+<extends src="src/layouts/master.html">
+  <block name="template">
+    <table class="w-full font-arial">
+      <tr>
+        <td align="center" class="bg-accent-light">
+          <table class="w-175 sm:w-full">
+            <tr>
+              <td class="px-5 py-12 sm:p-6">
+                <table class="w-full">
+                  <tr>
+                    <td>
+                      <div class="text-center">
+                        <a href="https://secure.heights.edu">
+                          <if condition="page.env === 'production'">
+                            <img src="<%= asset_path('header-logo.png') %>" width="600" alt="Logo">
+                          </if>
+                          <else>
+                            <img src="logo.png" width="600" alt="Logo">
+                          </else>
+                        </a>
+                      </div>
+                      <div class="leading-8 sm:leading-4">&zwnj;</div>
+                      <div class="text-center">
+                        <if condition="page.env === 'production'">
+                        <% if @student.picture.attached? %>
+                          <img class="rounded-full sm:w-20" src="<%= url_for(@student.picture.variant(:thumb) ) %>" alt="">
+                        <% end %>
+                        </if>
+                        <else>
+                          <img src="avatar.png" width="100" alt="Smiles Davis" class="rounded-full sm:w-20">
+                        </else>
+                      </div>
+                      <div class="leading-30 sm:leading-16">&zwnj;</div>
+
+                      <table class="w-full">
+                        <tr>
+                          <td class="px-12 sm:p-0">
+                            <h1 class="m-0 text-4xl leading-14 sm:leading-11 text-center text-accent-dark">
+                              Electronic Report for <%= @student.first_name %> <%= @student.last_name %>
+                            </h1>
+                            <h2 class="m-0 text-xl leading-14 sm:leading-11 text-center text-accent">Mentor – <%= @student.advisor_name %></h2>
+                          </td>
+                        </tr>
+                      </table>
+                      
+                      
+
+                      <div class="leading-12 sm:leading-32">&zwnj;</div>
+                     
+                      <p class="m-0 text-base leading-6 text-center text-gray-dark"><%= Date.today.in_time_zone('EST').strftime("%B %d, %Y") %></p>
+                      <table>
+                        <thead>
+                          <tr>
+                            <th class="w-1/6">
+                              <strong>Teacher</strong>
+                            </th>
+                            <th class="w-1/10">
+                              <strong>Class</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Q1</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Q2</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>MEX</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Sem</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Q3</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Q4</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>FEX</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>Sem</strong>
+                            </th>
+                            <th class="w-1/12 text-center">
+                              <strong>FNL</strong>
+                            </th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <% @student.record_courses.order(:meeting_time).each do |course| %>
+                            <% entry = RecordStudentCourseTranscript.where(record_student_id: @student.id, record_course_id: course.id).first_or_initialize %>
+                            <tr>
+                                <td m-0 text-base leading-6 text-center text-black>
+                                  <%= course.record_staffs.pluck(:preferred_name, :last_name).join(" ") %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= course.name %><br />
+                                  (<%= render RecordCourseDateComponent.new( scheduled_time: entry.record_course.meeting_time, school: entry.record_course.school, compact: true ) %>)
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.q1_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.q2_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.midterm_exam_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.semester1_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.q3_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.q4_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.final_exam_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.semester2_grade %>
+                                </td>
+                                <td class="m-0 text-base leading-6 text-center text-black">
+                                  <%= entry.final_grade %>
+                                </td>
+                            </tr>
+                          <% end %>
+                        </tbody>
+                      </table>
+                      <p>
+                        <ul>
+                          <li>A paper report card will be mailed at a later date.</li>
+                          <li>If you need an official transcript, please contact your school head.</li>
+                          <li>Please do not reply to this email.</li>
+                        </ul>
+                      </p>
+                      <div class="leading-16">&zwnj;</div>
+                      <component src="src/components/footer.html" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>

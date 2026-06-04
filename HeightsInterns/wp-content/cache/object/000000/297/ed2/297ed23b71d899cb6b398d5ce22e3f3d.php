@@ -1,0 +1,14 @@
+'w.U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:2309;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-05-15 10:16:13";s:13:"post_date_gmt";s:19:"2012-05-15 14:16:13";s:12:"post_content";s:1780:"<img class="alignright size-medium wp-image-4898" alt="wrestling" src="http://www.heights.edu/dev2/wp-content/uploads/2013/04/wrestling-300x199.jpg" width="300" height="199" />Develop your wrestling game and learn how to fight at close quarters. Wrestlers grouped by age, skill, and experience will learn the basics, practice moves, analyze wrestling film, and fight for the top spot in takedown competitions and live wrestling. Wrestlers will put new moves and strategies to work in technique sessions and try them out later in all-out live wrestling. This camp is for wrestlers of ALL skill levels! Exceptions for younger and older wrestlers can be made depending on age and weight class. Throughout the week, campers are paired up to drill takedowns and work on different moves. For the best results from this camp, wrestlers should try to sign up with a friend or classmate of comparable weight and skill level, to partner up with. (discounts are available for teams &amp; partners - for any questions about discounts or concerns about weight classes, email director, found below)
+
+Dates: June 23-27, 2014
+
+Hours: 9:00 am – 3:00 pm
+
+Ages: Young men entering grades 3 – 12
+
+Fees: $305 per 1-week session
+<p dir="ltr">Joe Breslin, Varsity Wrestling Coach at The Heights School directs the camp</p>
+<p dir="ltr">Contact Joe Breslin at The Heights School jbreslin@heights.edu</p>
+Notes: Campers should wear a tee shirt, comfortable shorts, and socks.Campers should bring a bag lunch and drink from home. It is recommended that campers bring wrestling shoes. It is recommended that campers with braces bring mouthpieces. Campers may bring wrestling headgear if desired.
+
+<a href="https://thriva.activenetwork.com/Reg4/Form.aspx?IDTD=5707626&amp;RF=3709104&amp;mode=0"> </a>";s:10:"post_title";s:21:"Wrestling Summer Camp";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:21:"wrestling-summer-camp";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-05-15 10:16:13";s:17:"post_modified_gmt";s:19:"2012-05-15 14:16:13";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:231;s:4:"guid";s:36:"http://www.heights.edu/?page_id=2309";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}

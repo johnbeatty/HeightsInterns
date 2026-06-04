@@ -1,0 +1,24 @@
+'w.U<?php exit; ?>a:1:{s:7:"content";O:8:"stdClass":24:{s:2:"ID";i:2587;s:11:"post_author";s:1:"1";s:9:"post_date";s:19:"2012-08-09 18:43:13";s:13:"post_date_gmt";s:19:"2012-08-09 22:43:13";s:12:"post_content";s:3800:"<p style="text-align: center"><a href="http://www.heights.edu/dev2/wp-content/uploads/2012/08/Visit.jpg"><img class="aligncenter  wp-image-3610" title="Visit" src="http://www.heights.edu/dev2/wp-content/uploads/2012/08/Visit.jpg" alt="" width="346" height="230" /></a></p>
+<strong>Experience The Heights First-Hand!</strong>
+
+<strong><span style="text-decoration: underline"><em>Visit Day Guidelines:</em></span></strong>
+
+<a href="http://www.heights.edu/dev2/wp-content/uploads/2012/08/Maloney-thumbs-up.jpg"><img class="alignright  wp-image-3595" style="border-style: initial;border-color: initial;cursor: default;border-width: 0px" title="Maloney thumbs up" src="http://www.heights.edu/dev2/wp-content/uploads/2012/08/Maloney-thumbs-up-681x1024.jpg" alt="" width="208" height="312" /></a>
+<ul>
+	<li><strong>Scheduling</strong>: To schedule your shadow day, please <a title="contact us" href="http://www.heights.edu/admissions/contact-us/" target="_blank">contact us</a>.</li>
+	<li><strong>Arrival</strong>: Student visitors should arrive to the Admissions Office by 8:15am.</li>
+	<li><strong>Dress Code</strong>: Visitors are encouraged to dress as Heights students. For 3rd-7th graders this means a dress shirt, tie, slacks, and dress shoes (loosely defined, of course, for our younger boys—hiking boots are fine!).  8th-12th Graders follow similar guidelines, but must also wear a blazer.  If you don't have a blazer, please don't purchase one just for the shadow day!</li>
+	<li><strong>What should I bring?</strong> 3rd-8th Grade visitors should bring a backpack, lunch, and a change of clothes for gym (t-shirt, shorts, sneakers, sweatshirt). Upper School visitors need only bring a notebook and a book (for those rare classes when your host will have a test). Lunch for high school visitors is on us!</li>
+	<li><strong>Pick-up</strong>:  Pick-up is at 3:05, though we ask your patience as some teachers are so enthusiastic about their material that they may, on occasion, finish class a minute or two late.</li>
+	<li><strong>Weather delays and cancelations</strong>: The Heights follows Montgomery County Public Schools for weather delays and cancelations. If there is a two-hour delay, we will open at 10:40. If school is cancelled, we will be in touch with you the day after the scheduled visit to put another date on the calendar. Of course, if we are not closed but you don't feel it prudent to visit in light of weather conditions, feel free to reschedule your visit. We're happy to help you find a more convenient time.</li>
+</ul>
+&nbsp;
+
+<strong><span style="text-decoration: underline"><em>Tips for a successful shadow day:</em></span></strong>
+<ul>
+	<li>Introduce yourself to our teachers. They will likely reach out to you first, but, just in case they don't, make sure you say hello. Ask any Heights alumnus and he will tell you that the best part about The Heights isn't the curriculum, the campus, or the lunch, it's our teachers! Take the time to get to know them.</li>
+	<li>If you have any extracurricular interests, please tell us when you arrive in the morning. We'll do our best to introduce you to the different activities at the school.</li>
+	<li>Try to relax. It's never easy to be a visitor in a new school, but pretend that this is the beginning of your second year at The Heights. You'll find that, notwithstanding the blazers, ours is a relaxed environment where students are given a great deal of freedom to be themselves and interact with the faculty.</li>
+	<li>Have fun! Your education, much like your future professional life, should be enjoyable!</li>
+</ul>
+<img class="wp-image-3593 alignnone" title="Lower School Studying" src="http://www.heights.edu/dev2/wp-content/uploads/2012/08/Lower-School-Studying-1024x680.jpg" alt="" width="351" height="233" />";s:10:"post_title";s:17:"Visit The Heights";s:12:"post_excerpt";s:0:"";s:11:"post_status";s:7:"publish";s:14:"comment_status";s:6:"closed";s:11:"ping_status";s:4:"open";s:13:"post_password";s:0:"";s:9:"post_name";s:17:"visit-the-heights";s:7:"to_ping";s:0:"";s:6:"pinged";s:0:"";s:13:"post_modified";s:19:"2012-08-09 18:43:13";s:17:"post_modified_gmt";s:19:"2012-08-09 22:43:13";s:21:"post_content_filtered";s:0:"";s:11:"post_parent";i:1217;s:4:"guid";s:36:"http://www.heights.edu/?page_id=2587";s:10:"menu_order";i:0;s:9:"post_type";s:4:"page";s:14:"post_mime_type";s:0:"";s:13:"comment_count";s:1:"0";s:6:"filter";s:3:"raw";}}
